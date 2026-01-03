@@ -1,6 +1,6 @@
-# React + TypeScript + Vite + Recharts
+# React + javaScript + Vite + Recharts
 
-This is a data dashboard project based on React, TypeScript, Vite, and Recharts.
+This is a data dashboard project based on React, javaScript, Vite, and Recharts.
 
 Currently, two official plugins are available:
 
